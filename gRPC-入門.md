@@ -33,10 +33,10 @@ $ go get -u github.com/golang/protobuf/protoc-gen-go
 
 ```bash
 # ターミナルを2つ開いて
-cd $GOPATH/src/google.golang.org/grpc/examples/helloworld
+$ cd $GOPATH/src/google.golang.org/grpc/examples/helloworld
 # それぞれ実行
-go run greeter_server/main.go
-go run greeter_client/main.go
+$ go run greeter_server/main.go
+$ go run greeter_client/main.go
 // client の実行結果
 // Greeting: Hello world
 ```
